@@ -1,0 +1,10 @@
+{
+  "calibration_rms_px": 0.041,
+  "scenes": 30,
+  "fruit_measured": "135/150",
+  "flagged_as_touching": 15,
+  "mean_size_error_mm": 1.2,
+  "p95_size_error_mm": 3.88,
+  "mean_error_flat_assumption_mm": 11.65,
+  "tomato_ripeness_right_pct": 100.0
+}
